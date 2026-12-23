@@ -1,0 +1,87 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Armazém 25 - A Padaria | Umarizal, Belém</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--noite:#0e2a31;--verm:#c4161c;--ouro:#e3b866;--creme:#f7efe0;--cacau:#2a1710;--ink:#1d1410;--s:72px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.6 'IBM Plex Sans',sans-serif;background:var(--creme);color:var(--ink);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.num{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.08}
+.w{padding:0 22px;max-width:1160px;margin:0 auto}
+.bt{display:inline-block;background:var(--verm);color:#fff;text-decoration:none;font-weight:600;padding:15px 22px;border-radius:2px;border:2px solid var(--cacau);box-shadow:4px 4px 0 var(--cacau);min-height:48px}
+.bt.ouro{background:var(--ouro);color:var(--cacau)}
+nav{background:var(--noite);color:var(--creme);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;position:sticky;top:0;z-index:5}
+nav b{font-family:'Alfa Slab One';font-weight:400;font-size:19px}nav .bt{padding:9px 14px;font-size:15px;min-height:0;box-shadow:none;border-color:var(--ouro)}
+.hero{background:var(--noite);color:var(--creme);display:grid;grid-template-columns:minmax(0,1fr);}
+.hero .pic{aspect-ratio:1/1;overflow:hidden;background:#000}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:34px 22px 56px}
+.hero .sel{display:inline-block;color:var(--ouro);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+h1{font-size:clamp(40px,12vw,76px);margin-bottom:18px}h1 em{font-style:normal;color:var(--ouro)}
+.hero p{max-width:30em;margin-bottom:26px;color:#e6dcc8}.hero .bts{display:flex;gap:14px;flex-wrap:wrap}
+.hero .bt{border-color:var(--ouro);box-shadow:4px 4px 0 var(--verm)}
+.faixa{background:var(--verm);color:#fff;text-align:center;padding:20px 22px;font-weight:600}.faixa b{font-family:'Alfa Slab One';font-weight:400;font-size:34px;margin-right:10px;color:var(--ouro)}
+section{padding:var(--s) 0}
+.rot{display:block;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--verm);margin-bottom:12px}
+h2{font-size:clamp(32px,9vw,54px);margin-bottom:16px}.lead{max-width:34em;margin-bottom:34px}
+.vit{display:grid;gap:34px}
+.card{background:#fff;border:2px solid var(--cacau);box-shadow:6px 6px 0 var(--cacau)}
+.card .pic{aspect-ratio:4/5;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:22px;position:relative}.num{position:absolute;top:-28px;right:18px;background:var(--noite);color:var(--ouro);padding:8px 12px;font-size:20px;border:2px solid var(--cacau)}
+.ct h3{font-size:30px;margin-bottom:8px}.ct p{margin-bottom:18px}
+.casa{background:var(--noite);color:var(--creme)}.casa .rot{color:var(--ouro)}
+.casa .pic{margin-bottom:26px;border:2px solid var(--ouro)}.casa .pic img{width:100%}
+.frase{font-family:'Alfa Slab One';font-size:clamp(26px,7vw,40px);line-height:1.2;margin:34px 0}
+.gal{display:grid;gap:18px}.gal .pic{border:2px solid var(--cacau);box-shadow:5px 5px 0 var(--cacau)}.gal .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal .alta img{aspect-ratio:4/5}.gal figcaption{padding:10px 2px 0;font-size:15px}
+.deps{background:var(--ouro)}.dep{background:var(--creme);border:2px solid var(--cacau);padding:26px;margin-bottom:22px;box-shadow:5px 5px 0 var(--cacau)}
+.dep blockquote{font-size:17px;margin-bottom:14px}.dep figcaption{font-weight:600;color:var(--verm)}
+.ped{background:#fff}form{border:2px solid var(--cacau);padding:24px;background:var(--creme);box-shadow:6px 6px 0 var(--cacau);max-width:640px}
+legend{font-family:'Alfa Slab One';font-size:24px;margin-bottom:14px}fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 14px;border:2px solid var(--cacau);background:#fff}
+label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--ouro)}label:has(:focus-visible){outline:3px solid var(--verm);outline-offset:2px}
+form>label{display:block;font-weight:600;margin-bottom:6px}input[type=text]{border:2px solid var(--cacau);padding:10px 12px;background:#fff;font:inherit;margin-bottom:16px}
+[data-msg]{background:#fff;border-left:5px solid var(--verm);padding:12px 14px;margin-bottom:18px;font-size:15px}
+.duv{max-width:760px}details{border-bottom:2px solid var(--cacau)}summary{font-weight:600;padding:14px 0}details p{padding:0 0 18px}
+.hor{background:var(--cacau);color:var(--creme)}.hor .rot{color:var(--ouro)}dl{max-width:420px;margin:24px 0}dl div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #5a4338}dt{font-weight:600}dd{color:var(--ouro)}
+.end{margin-bottom:26px}
+footer{background:#000;color:#bba;padding:26px 22px 110px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.hero .pic{aspect-ratio:auto;order:2}.hero .tx{align-self:center;padding:60px 5vw}
+.vit{grid-template-columns:repeat(2,minmax(0,1fr))}.vit .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}.vit .card:last-child .pic{aspect-ratio:auto}
+.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.fixo{display:none}}
+</style></head><body>
+<nav><b>Armazém 25</b><a data-btn data-botao-topo class="bt" href="#pedido">Fazer pedido</a></nav>
+<header class="hero"><div class="pic" data-abre="0"><img src="img/topo.jpg" alt="Panetone com gotas de chocolate no papel da casa" width="1200" height="1200"></div>
+<div class="tx" data-cta-topo><span class="sel" data-abre="1">Padaria · Umarizal, Belém</span><h1 data-abre="2">Armazém 25, <em>a padaria</em></h1><p data-abre="3">Panetone, folhados, torta de chocolate, sanduíche e chocolate gelado. Escolha o que quer e mande o pedido direto no WhatsApp.</p>
+<div class="bts" data-abre="4"><a data-btn class="bt ouro" href="#vitrine">Ver a vitrine</a><a data-btn class="bt" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa"><b>4,4</b> nota no Google, com 753 avaliações</div>
+<section id="vitrine"><div class="w"><span class="rot">Vitrine</span><h2>O que sai do balcão</h2><p class="lead">Cinco da casa. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p><div class="vit"><article class="card" data-entra="foto"><div class="pic"><img src="img/panetone.jpg" alt="Panetone" loading="lazy"></div><div class="ct"><span class="num">01</span><h3>Panetone</h3><p>Panetone com gotas de chocolate e crocante por cima, no papel marrom da casa.</p><a data-btn class="bt" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20o%20panetone.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/folhado.jpg" alt="Doces folhados" loading="lazy"></div><div class="ct"><span class="num">02</span><h3>Doces folhados</h3><p>Folhados com cobertura branca fininha e chocolate, direto da vitrine.</p><a data-btn class="bt" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20os%20doces%20folhados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Torta de chocolate" loading="lazy"></div><div class="ct"><span class="num">03</span><h3>Torta de chocolate</h3><p>Torta com cobertura de chocolate, com a plaquinha do Armazém 25 em cima.</p><a data-btn class="bt" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20a%20torta%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche" loading="lazy"></div><div class="ct"><span class="num">04</span><h3>Sanduíche</h3><p>Pão de crosta dourada recheado, servido no prato azul da casa.</p><a data-btn class="bt" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/chocolate.jpg" alt="Chocolate gelado" loading="lazy"></div><div class="ct"><span class="num">05</span><h3>Chocolate gelado</h3><p>Caneca cheia, com calda de chocolate escorrendo pelo vidro.</p><a data-btn class="bt" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20o%20chocolate%20gelado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="w"><span class="rot">A casa</span><h2>Entre pela porta do losango</h2>
+<div class="pic" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Armazém 25 - A Padaria" loading="lazy"></div></div>
+<p>Tv. Almirante Wandenkolk, 350, no Umarizal. Letreiro verde com placa vermelha e flores na calçada: é fácil de achar.</p>
+<p class="frase" data-palavras>Salão amplo, vitrine cheia e mesa posta para ficar.</p>
+<div class="pic" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão com cortina vermelha e luzinhas" loading="lazy"></div></div>
+<p>Dentro, o teto de luzes e plantas, as mesas de madeira e o balcão de pães e doces.</p></div></section>
+<section><div class="w"><span class="rot">Galeria</span><h2>Um olhada por dentro</h2><p class="lead">Fotos da própria casa: prateleiras de pães, salão e a entrada.</p>
+<div class="gal"><figure class="pic" data-entra="foto"><div class="pic"><img src="img/padaria.jpg" alt="Prateleiras de pães e balcão" loading="lazy"></div><figcaption>Prateleiras de pães e o balcão</figcaption></figure>
+<figure class="pic alta" data-entra="foto"><div class="pic"><img src="img/g-salao.jpg" alt="Cortina vermelha e luzinhas no teto" loading="lazy"></div><figcaption>A cortina vermelha do teto</figcaption></figure>
+<figure class="pic" data-entra="foto"><div class="pic"><img src="img/g-entrada.jpg" alt="Entrada com bancos de madeira" loading="lazy"></div><figcaption>A entrada, com bancos de madeira</figcaption></figure></div></div></section>
+<section class="deps"><div class="w"><span class="rot" style="color:var(--cacau)">Depoimentos</span><h2>Quem deu 5 estrelas</h2><figure class="dep"><blockquote>“Fui duas vezes no local. A primeira com uma amiga acompanhada de sua cachorrinha e na segunda com um grupo de amigas para comemorar o meu aniversário. Ambas as vezes fomos tratadas EXTREMAMENTE bem! Seja pela atenção com o bem estar da cachorrinha e o nosso na área reservada pra nós ou seja pela atenção demandada para o atendimento à minha mesa no meu aniversário. O gerente, acredito eu, do local foi super querido e simpático, muito prestativo também. Recomendo demais o local. A comida também estava fantástica nas duas vezes que fui. Me apaixonei pelo local.”</blockquote><figcaption>Samia C. · 5 estrelas, no Google</figcaption></figure><figure class="dep"><blockquote>“Comida deliciosa, bebidas saborosas, ambiente tranquilo e atendimento ótimo. Os preços variam bastante, então, o quanto você gastará é relativo.<br>De um modo geral, vale muito a pena conhecer. Recomendo muito! Voltaremos com certeza!”</blockquote><figcaption>Maria D. · 5 estrelas, no Google</figcaption></figure></div></section>
+<section class="ped" id="pedido"><div class="w"><span class="rot">Pedido</span><h2>Monte o seu pedido</h2><p class="lead">Marque o que quer e o texto da mensagem se escreve sozinho.</p>
+<form data-pedido="5591985860329" data-oi="Oi, Armazém 25! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="panetone">Panetone</label><label><input type="checkbox" value="doces folhados">Doces folhados</label><label><input type="checkbox" value="torta de chocolate">Torta de chocolate</label><label><input type="checkbox" value="sanduíche">Sanduíche</label><label><input type="checkbox" value="chocolate gelado">Chocolate gelado</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Armazém 25! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5591985860329" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w duv"><span class="rot">Dúvidas</span><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido acima ou toque em pedir em qualquer item da vitrine. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores são passados na conversa.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas vocês abrem?</summary><p>Segunda a sábado, das 7h às 21h. Domingo, das 7h às 12h.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá sim: Tv. Almirante Wandenkolk, 350, Umarizal, Belém. Tem salão para sentar.</p></details></div></section>
+<section class="hor"><div class="w"><span class="rot">Horário e endereço</span><h2>Venha tomar um café</h2><dl><div><dt>Segunda a sábado</dt><dd>07:00 – 21:00</dd></div><div><dt>Domingo</dt><dd>07:00 – 12:00</dd></div></dl>
+<p class="end">Tv. Almirante Wandenkolk, 350 · Umarizal · Belém, PA · CEP 66055-030</p>
+<a data-btn class="bt ouro" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Armazém 25 - A Padaria · Umarizal, Belém</footer>
+<a data-btn class="bt fixo" id="fixo" href="https://wa.me/5591985860329?text=Oi%2C%20Armaz%C3%A9m%2025%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
